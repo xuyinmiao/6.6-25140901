@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.env
+tools/
+cache/
+.DS_Store
+targets/challenge
+logs/run.txt
+output/vuln.json
