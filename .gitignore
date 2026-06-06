@@ -7,5 +7,3 @@ tools/
 cache/
 .DS_Store
 targets/challenge
-logs/run.txt
-output/vuln.json
